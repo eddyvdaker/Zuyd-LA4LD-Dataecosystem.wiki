@@ -1,1 +1,1 @@
-The wiki page for sprint item BLI003
+The wiki page for sprint item [BLI003](https://github.com/eddyvdaker/Zuyd-LA4LD-Dataecosystem/issues/3)
