@@ -6,3 +6,5 @@
 - [ ] Add user setting (changing password)
 - [ ] Add user settings for admin (change email, class, etc.)
 - [ ] Store configurations in DB, add these to admin panel
+- [ ] Make placeholder text configurable in admin panel
+
