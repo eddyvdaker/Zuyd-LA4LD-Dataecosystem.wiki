@@ -10,4 +10,5 @@ This page contains a list of items that either become backlog items for future s
 - [ ] Add user settings for admin (change email, class, etc.)
 - [ ] Store configurations in DB, add these to admin panel
 - [ ] Make placeholder text configurable in admin panel
+- [ ] Show log files on admin page
 
