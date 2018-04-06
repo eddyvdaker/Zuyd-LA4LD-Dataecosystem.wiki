@@ -1,5 +1,7 @@
+This page contains a list of items that either become backlog items for future sprints (large or high priority items), or are done during the development of another sprint item (very small, low priority item).
+
 - [ ] Refactor application to use blueprints
-- [ ] Also add import courses functionalitiy
+- [ ] Also add import courses functionality
 - [ ] Write some details of user import to log file
 - [ ] Give data on user import (users imported, users skipped and why)
 - [ ] Improve page layout (add bootstrap)
