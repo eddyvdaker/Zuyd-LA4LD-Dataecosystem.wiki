@@ -1,4 +1,5 @@
 - [ ] Refactor application to use blueprints
+- [ ] Also add import courses functionalitiy
 - [ ] Write some details of user import to log file
 - [ ] Give data on user import (users imported, users skipped and why)
 - [ ] Improve page layout (add bootstrap)
