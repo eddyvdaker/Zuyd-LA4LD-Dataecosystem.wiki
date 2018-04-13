@@ -2,4 +2,6 @@ This page contains a list of items that either become backlog items for future s
 - [ ] Refactor profile.html template
 - [ ] Refactor User model
 - [ ] Refactor admin/admin.html template
+- [ ] Check on results import (which version of module should result be linked to?)
+- [ ] Nested `for` and `if` in results route smells
 
