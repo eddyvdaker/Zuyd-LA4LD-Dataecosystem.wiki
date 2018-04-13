@@ -1,4 +1,4 @@
 This page contains a list of items that either become backlog items for future sprints (large or high priority items), or are done during the development of another sprint item (very small, low priority item). Items are removed when done or put into the backlog.
-*[ ] Refactor profile.html template
-*[ ] Refactor User model
+- [ ] Refactor profile.html template
+- [ ] Refactor User model
 
