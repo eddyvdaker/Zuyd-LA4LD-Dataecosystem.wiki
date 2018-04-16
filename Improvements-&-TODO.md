@@ -8,3 +8,6 @@ This page contains a list of items that either become backlog items for future s
 - [ ] Delete function in admin panel for users and modules
 - [ ] Manual creation in admin panel for users and modules
 - [ ] Manual password reset in admin panel
+- [ ] Create student module overview
+- [ ] Make modules in data (at this time only in results) clickable and redirect to module information page
+- [ ] Create module information page
