@@ -13,4 +13,5 @@ This page contains a list of items that either become backlog items for future s
 - [ ] Create module information page
 - [ ] Add export all data (data takeout for GDRP compliance)
 - [ ] Add export for each field
+- [ ] Create tabs for admin panel categories
 - [ ] Add delete all data for user (data deletion for GDRP compliance)
