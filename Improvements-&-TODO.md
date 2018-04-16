@@ -11,3 +11,6 @@ This page contains a list of items that either become backlog items for future s
 - [ ] Create student module overview
 - [ ] Make modules in data (at this time only in results) clickable and redirect to module information page
 - [ ] Create module information page
+- [ ] Add export all data (data takeout for GDRP compliance)
+- [ ] Add export for each field
+- [ ] Add delete all data for user (data deletion for GDRP compliance)
