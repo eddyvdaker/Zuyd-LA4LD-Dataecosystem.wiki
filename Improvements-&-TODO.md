@@ -5,3 +5,5 @@ This page contains a list of items that either become backlog items for future s
 - [ ] Check on results import (which version of module should result be linked to?)
 - [ ] Nested `for` and `if` in results route smells
 - [ ] Error when an incomplete user has been imported and an admin tries to edit said user
+- [ ] Delete function in admin panel for users and modules
+- [ ] Manual creation in admin panel for users and modules
