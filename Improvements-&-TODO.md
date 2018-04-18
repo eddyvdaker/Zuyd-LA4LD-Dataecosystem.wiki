@@ -16,3 +16,4 @@ This page contains a list of items that either become backlog items for future s
 - [ ] Filter tables on webpage (for example the results page)
 - [ ] Create tabs for admin panel categories
 - [ ] Add delete all data for user (data deletion for GDRP compliance)
+- [ ] Check multi-line parts of code for style consistency
