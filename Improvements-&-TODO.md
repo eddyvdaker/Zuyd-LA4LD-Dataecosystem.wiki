@@ -14,7 +14,6 @@ This page contains a list of items that either become backlog items for future s
 - [ ] Add export all data (data takeout for GDRP compliance)
 - [ ] Add export for each field
 - [ ] Add admin parts to Blueprints, making the admin blueprint only load the different parts of the admin panel 
-- [ ] Instead of plain html links to different pages on the admin panel, work with tabs or something like tabs to make it more user friendly
 - [ ] Filter tables on webpage (for example the results page)
 - [ ] Create tabs for admin panel categories
 - [ ] Add delete all data for user (data deletion for GDRP compliance)
