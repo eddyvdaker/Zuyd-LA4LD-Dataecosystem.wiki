@@ -13,6 +13,7 @@ This page contains a list of items that either become backlog items for future s
 - [ ] Create module information page
 - [ ] Add export all data (data takeout for GDRP compliance)
 - [ ] Add export for each field
+- [ ] Replace all token/key/password generation with a Python Secrets implementation
 - [ ] Add admin parts to Blueprints, making the admin blueprint only load the different parts of the admin panel 
 - [ ] Filter tables on webpage (for example the results page)
 - [ ] Create tabs for admin panel categories
